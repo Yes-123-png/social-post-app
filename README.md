@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3W Social – Mini Social Post Application
 
 A React + Express + MongoDB implementation of the 3W Full Stack Internship assignment.
@@ -83,3 +84,6 @@ Open the Vite URL, usually `http://localhost:5173`.
 - Add screenshots to the README.
 - Confirm GitHub repository is public and submit its URL and deployed URLs in the assignment form.
 - Never commit `.env` or real secrets.
+=======
+# social-post-app
+>>>>>>> 86b7bb77c48bad2e773f284727165836d17f05af
